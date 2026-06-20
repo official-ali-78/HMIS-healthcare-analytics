@@ -1,0 +1,40 @@
+-----------------------------------------
+-- Insights
+----------------------------------------
+
+-- Executive Insights
+
+/* The hospital served 30000 unique patients across all departments during the analysis period.
+Average patient length of stay was 5 days, indicating overall hospital resource utilization.
+The highest patient volume was observed in the Surgery department, suggesting increased demand for those services.
+Infectious disease was the most common diagnosis, accounting for the largest share of admissions.
+
+ -- Patient Analytics Insights
+
+The 19–35 age group represented the largest patient segment, indicating higher healthcare utilization among young adults.
+Male/Female patients accounted for 53.1% and 44.9% of total admissions, showing a relatively balanced patient demographic.
+A small percentage of patients experienced extended hospital stays (>10 days), which may indicate severe conditions or resource-intensive treatments.
+
+-- Department Performance Insights
+
+The Surgery department handled the highest number of admissions, highlighting its critical role in hospital operations.
+Some departments showed significantly lower patient volumes, suggesting opportunities for resource reallocation.
+Department-level patient distribution indicates that hospital demand is concentrated in a few key specialties.
+
+-- Diagnostics Insights
+
+Pathology was the most frequently performed diagnostic test, indicating high demand for that diagnostic service.
+Diagnostic activity closely followed admission patterns, suggesting effective utilization of testing facilities.
+Certain diagnostic categories were underutilized, which may require further investigation into service demand.
+
+-- Bed & Resource Utilization Insights
+
+Bed occupancy reached 65.06%, demonstrating the level of hospital capacity utilization.
+High occupancy rates may indicate potential resource constraints during peak admission periods.
+Monitoring occupancy trends can help optimize bed allocation and reduce patient wait times.
+
+-- Financial Insights
+
+Total  revenue generated during the analysis period was 1.6 billion.
+Insurance-covered amounts represented 58% of total billing, reducing direct patient payment burden.
+A significant portion of revenue originated from Surgery department, making it a key revenue-generating department.
